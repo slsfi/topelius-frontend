@@ -8,12 +8,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-production.1] – 2026-12-22
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Disable static collection menu generation.
-- Nginx: set real IP from trusted upstream proxy.
-- Lower SSR rate limit limit to 60 requests per minute.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([21e19c0](https://github.com/slsfi/topelius-frontend/commit/21e19c091c6134cc7819a5580def680405227c30))
+- Disable static collection menu generation. ([e6c9692](https://github.com/slsfi/topelius-frontend/commit/e6c96926813dd0d8cf973c5f10a7229be5ca00f0))
+- Nginx: set real IP from trusted upstream proxy. ([dfa4815](https://github.com/slsfi/topelius-frontend/commit/dfa48150bdcec5f870d21bbb1dbad95387c4bd6f))
+- Lower SSR rate limit limit to 60 requests per minute. ([4ce884c](https://github.com/slsfi/topelius-frontend/commit/4ce884c2a7f2cc36bb6db42d8b232ff2bfc6d9f7))
 
 
 
@@ -2366,6 +2370,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-production.1]: https://github.com/slsfi/topelius-frontend/compare/4.2.3-production.1...4.3.1-production.1
 [4.2.3-production.1]: https://github.com/slsfi/topelius-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/topelius-frontend/compare/4.1.0-production.1...4.2.1-production.1
 [4.1.0-production.1]: https://github.com/slsfi/topelius-frontend/compare/4.0.0-production.1...4.1.0-production.1
